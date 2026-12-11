@@ -193,7 +193,7 @@ class _UserProfileScreenState extends State<UserProfileScreen> {
               title: const Text('Share profile'),
               onTap: () {
                 Navigator.pop(sheetContext);
-                Share.share('Check out @${bundle.profile['username'] ?? ''} on Gather: https://eiquoab.xyz/user?id=${widget.userId}');
+                Share.share('Check out @${bundle.profile['username'] ?? ''} on NollyJolly: https://eiquoab.xyz/user?id=${widget.userId}');
               },
             ),
             ListTile(
