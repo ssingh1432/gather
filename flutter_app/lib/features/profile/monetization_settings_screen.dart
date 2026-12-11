@@ -182,7 +182,7 @@ class _MonetizationSettingsScreenState extends State<MonetizationSettingsScreen>
         padding: EdgeInsets.all(14),
         child: Text(
           'Earn a share of ad revenue when ads appear on your posts. This is early — payouts are '
-          'reviewed and sent manually while Gather is small, not automatic. There are a few steps '
+          'reviewed and sent manually while NollyJolly is small, not automatic. There are a few steps '
           'to unlock it.',
         ),
       ),
