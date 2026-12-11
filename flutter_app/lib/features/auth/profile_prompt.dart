@@ -10,7 +10,7 @@ Future<void> showProfileCompletionPrompt(BuildContext context) async {
     context: context,
     barrierDismissible: false,
     builder: (ctx) => AlertDialog(
-      title: const Text('Welcome to Gather! 🎉'),
+      title: const Text('Welcome to NollyJolly! 🎉'),
       content: const Text(
         'Want to add a profile photo and a short bio now? It helps people recognize you. '
         'You can always do this later from your profile.',
