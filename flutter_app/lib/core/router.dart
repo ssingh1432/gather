@@ -84,7 +84,7 @@ final appRouter = GoRouter(
         text.contains('access_denied') ||
         text.contains('invalid_request');
     return Scaffold(
-      appBar: AppBar(title: const Text('Gather')),
+      appBar: AppBar(title: const Text('NollyJolly')),
       body: Center(
         child: Padding(
           padding: const EdgeInsets.all(24),
