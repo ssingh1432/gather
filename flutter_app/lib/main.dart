@@ -152,7 +152,7 @@ class _GatherAppState extends ConsumerState<GatherApp> with WidgetsBindingObserv
 
   void _listenForSharedContent() {
     // Someone tapped "Share" from Facebook/TikTok/a news site/etc into
-    // Gather (see the SEND intent-filter in AndroidManifest.xml) — open
+    // NollyJolly (see the SEND intent-filter in AndroidManifest.xml) — open
     // compose pre-filled with whatever text/link they shared, rather than
     // trying to import the other platform's content directly.
     void handle(List<SharedMediaFile> files) {
@@ -177,7 +177,7 @@ class _GatherAppState extends ConsumerState<GatherApp> with WidgetsBindingObserv
   Widget build(BuildContext context) {
     final prefs = ref.watch(accessibilityProvider);
     return MaterialApp.router(
-      title: 'Gather',
+      title: 'NollyJolly',
       routerConfig: appRouter,
       theme: AccessibleTheme.resolve(AppTheme.light, highContrast: prefs.highContrast, reduceMotion: prefs.reduceMotion),
       darkTheme: AccessibleTheme.resolve(AppTheme.dark, highContrast: prefs.highContrast, reduceMotion: prefs.reduceMotion),
