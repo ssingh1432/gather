@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 
-/// Gather's centralized semantic color tokens and shared theme configuration.
+/// NollyJolly's centralized semantic color tokens and shared theme configuration.
 ///
 /// The semantic palette is intentionally defined separately from ThemeData so
 /// visual styling can use semantic roles without scattering raw HEX values
@@ -57,7 +57,7 @@ class AppColors {
   static const Color darkIcon = Color(0xFF9BA0A9);
 
   // Compatibility aliases retained during the staged migration. These
-  // aliases now resolve to the Gather gray primary system so legacy widgets
+  // aliases now resolve to the NollyJolly gray primary system so legacy widgets
   // cannot reintroduce the retired teal/primary appearance.
   static const Color brandTeal = primary;
   static const Color onBrandTeal = Color(0xFFFBFBFD);
