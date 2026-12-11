@@ -162,7 +162,7 @@ class _PageReviewsScreenState extends State<PageReviewsScreen> {
       builder: (_) => _ReportReviewSheet(pageId: widget.pageId, reviewId: review['id'] as String),
     );
     if (result == true && mounted) {
-      ScaffoldMessenger.of(context).showSnackBar(const SnackBar(content: Text('Report sent to Gather moderators.')));
+      ScaffoldMessenger.of(context).showSnackBar(const SnackBar(content: Text('Report sent to NollyJolly moderators.')));
     }
   }
 
@@ -695,7 +695,7 @@ class _ReportReviewSheetState extends State<_ReportReviewSheet> {
             children: [
               Text('Report review', style: Theme.of(context).textTheme.titleMedium?.copyWith(fontWeight: FontWeight.w700)),
               const SizedBox(height: PageTokens.spaceSm),
-              Text('Sent to Gather moderators, not the page.', style: Theme.of(context).textTheme.bodySmall?.copyWith(color: Theme.of(context).colorScheme.onSurfaceVariant)),
+              Text('Sent to NollyJolly moderators, not the page.', style: Theme.of(context).textTheme.bodySmall?.copyWith(color: Theme.of(context).colorScheme.onSurfaceVariant)),
               const SizedBox(height: PageTokens.spaceMd),
               Wrap(
                 spacing: 8,
