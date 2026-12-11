@@ -1,4 +1,4 @@
-# Gather — Moderator Guide
+# NollyJolly — Moderator Guide
 
 ## Report categories (14)
 spam · fake_account · harassment · hate_speech · violence · terrorism · child_abuse · adult_content · copyright · scam · impersonation · self_harm · drugs · other
