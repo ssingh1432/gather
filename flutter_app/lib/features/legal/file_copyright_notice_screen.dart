@@ -112,7 +112,7 @@ class _FileCopyrightNoticeScreenState extends State<FileCopyrightNoticeScreen> {
         padding: const EdgeInsets.all(16),
         children: [
           Text(
-            'Use this form only if you own the copyright, or act for the owner, and content on Gather '
+            'Use this form only if you own the copyright, or act for the owner, and content on NollyJolly '
             'uses your work without permission. Knowingly false notices can have legal consequences.',
             style: TextStyle(color: scheme.onSurfaceVariant),
           ),
