@@ -1,6 +1,6 @@
-# Gather — API Documentation
+# NollyJolly — API Documentation
 
-Gather has no custom REST server. The API is: (1) PostgREST tables under RLS, (2) Postgres RPC functions, (3) five Edge Functions, (4) Realtime channels. Table and RPC reference: **DATABASE.md §2–§3 and the Phase 12 section**.
+NollyJolly has no custom REST server. The API is: (1) PostgREST tables under RLS, (2) Postgres RPC functions, (3) five Edge Functions, (4) Realtime channels. Table and RPC reference: **DATABASE.md §2–§3 and the Phase 12 section**.
 
 ## Auth
 All calls use the Supabase JWT (`Authorization: Bearer <access_token>`) plus the anon `apikey`. Admin/moderator RPCs check role/permission inside the function and raise on failure. Step-up RPCs (`set_device_trust`, `revoke_device`) require AAL2 when 2FA is enrolled.
