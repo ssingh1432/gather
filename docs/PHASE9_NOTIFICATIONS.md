@@ -68,7 +68,7 @@ moderation UI's error handling too, in case failures were being swallowed.
 - `RESEND_API_KEY` — same one `auth-email` already uses, or a new one.
 - `NOTIFICATION_WEBHOOK_SECRET` — any random string you generate; must
   match the header you set on the Database Webhook below.
-- `NOTIFICATION_EMAIL_FROM` — optional, defaults to `Gather <noreply@eiquoab.xyz>`.
+- `NOTIFICATION_EMAIL_FROM` — optional, defaults to `NollyJolly <noreply@eiquoab.xyz>`.
 
 **Database Webhook** (Supabase Dashboard → Database → Webhooks → Create):
 - Table: `public.notifications`
