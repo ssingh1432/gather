@@ -27,7 +27,7 @@ class AccessibilityPrefs {
   static const double maxTextScale = 2.0;
   static const double defaultTextScale = 1.0;
 
-  /// Gather has always shipped light-only; dark/system are opt-in so nobody's
+  /// NollyJolly has always shipped light-only; dark/system are opt-in so nobody's
   /// UI changes unexpectedly when their phone is in dark mode.
   static const ThemeMode defaultThemeMode = ThemeMode.light;
 
