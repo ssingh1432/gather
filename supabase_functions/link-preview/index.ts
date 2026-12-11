@@ -1,5 +1,5 @@
 // Fetches Open Graph metadata for a URL a person pastes into a post, so
-// Gather can show a link preview card (title/image/site) without hosting
+// NollyJolly can show a link preview card (title/image/site) without hosting
 // or re-serving anyone else's content — same approach Twitter/Reddit/
 // WhatsApp use for cross-platform links. Results are cached in
 // public.link_previews so repeated posts of a popular link don't refetch.
