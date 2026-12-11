@@ -1,4 +1,4 @@
-# Gather — Security Documentation
+# NollyJolly — Security Documentation
 
 ## Threat model (summary)
 Untrusted client, public Supabase anon key, user-generated content (text, media, links), payments, minors possibly present, regulated market (Nepal).
