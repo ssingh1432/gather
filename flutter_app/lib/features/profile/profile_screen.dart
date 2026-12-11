@@ -66,7 +66,7 @@ class _ProfileScreenState extends ConsumerState<ProfileScreen> {
       context: context,
       builder: (dialogContext) => AlertDialog(
         title: const Text('Sign out?'),
-        content: const Text("You'll need to log in again to use Gather."),
+        content: const Text("You'll need to log in again to use NollyJolly."),
         actions: [
           TextButton(onPressed: () => Navigator.pop(dialogContext, false), child: const Text('Cancel')),
           FilledButton(onPressed: () => Navigator.pop(dialogContext, true), child: const Text('Sign out')),
@@ -116,7 +116,7 @@ class _ProfileScreenState extends ConsumerState<ProfileScreen> {
             icon: _signingOut ? const SizedBox(height: 20, width: 20, child: CircularProgressIndicator(strokeWidth: 2)) : const Icon(Icons.more_vert),
             onSelected: (value) {
               if (value == 'share') {
-                Share.share('Check out my profile on Gather: https://eiquoab.xyz/user?id=$uid');
+                Share.share('Check out my profile on NollyJolly: https://eiquoab.xyz/user?id=$uid');
               } else if (value == 'feedback') {
                 openBetaFeedback(context);
               } else if (value == 'signout') {
