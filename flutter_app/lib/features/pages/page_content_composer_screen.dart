@@ -9,7 +9,7 @@ import 'page_post_publish_service.dart';
 import 'pages_theme.dart';
 
 /// Create or edit a Page post. Rich media is deliberately Page-local so the
-/// normal Gather composer/media stack remains untouched.
+/// normal NollyJolly composer/media stack remains untouched.
 class PageContentComposerScreen extends StatefulWidget {
   const PageContentComposerScreen({super.key, required this.pageId, this.existingPost});
 
