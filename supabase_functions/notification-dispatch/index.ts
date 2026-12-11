@@ -46,7 +46,7 @@ const WEBHOOK_SECRET = Deno.env.get("NOTIFICATION_WEBHOOK_SECRET") ?? "";
 const FCM_SERVICE_ACCOUNT_JSON = Deno.env.get("FCM_SERVICE_ACCOUNT_JSON") ?? "";
 const FCM_PROJECT_ID = Deno.env.get("FCM_PROJECT_ID") ?? "";
 const RESEND_API_KEY = Deno.env.get("RESEND_API_KEY") ?? "";
-const FROM_ADDRESS = Deno.env.get("NOTIFICATION_EMAIL_FROM") || "Gather <noreply@eiquoab.xyz>";
+const FROM_ADDRESS = Deno.env.get("NOTIFICATION_EMAIL_FROM") || "NollyJolly <noreply@eiquoab.xyz>";
 const BRAND_COLOR = "#0F766E";
 
 const admin = createClient(SUPABASE_URL, SERVICE_ROLE_KEY);
@@ -197,7 +197,7 @@ function pushCopy(type: string, actorName: string, metadata: Record<string, unkn
       return { title: "Verification update", body: status === "verified" ? `${pageName} is now verified` : `${pageName}'s verification status is now "${status}"` };
     }
     default:
-      return { title: "Gather", body: `${name} interacted with your content` };
+      return { title: "NollyJolly", body: `${name} interacted with your content` };
   }
 }
 
@@ -319,14 +319,14 @@ function emailShell(preheader: string, heading: string, bodyHtml: string): strin
       <tr><td align="center">
         <table width="480" cellpadding="0" cellspacing="0" style="background:#ffffff;border-radius:12px;overflow:hidden;">
           <tr><td style="background:${BRAND_COLOR};padding:24px 32px;">
-            <span style="color:#ffffff;font-size:20px;font-weight:700;letter-spacing:0.3px;">Gather</span>
+            <span style="color:#ffffff;font-size:20px;font-weight:700;letter-spacing:0.3px;">NollyJolly</span>
           </td></tr>
           <tr><td style="padding:32px;">
             <h1 style="margin:0 0 16px;font-size:20px;color:#111827;">${heading}</h1>
             ${bodyHtml}
           </td></tr>
           <tr><td style="padding:20px 32px;background:#F9FAFB;color:#6B7280;font-size:12px;">
-            You're receiving this because of activity on your Gather account. Manage notification
+            You're receiving this because of activity on your NollyJolly account. Manage notification
             preferences in Settings &gt; Notifications.
           </td></tr>
         </table>
