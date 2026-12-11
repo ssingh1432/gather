@@ -1,4 +1,4 @@
-# Gather — Migration Guide
+# NollyJolly — Migration Guide
 
 ## How migrations run
 `scripts/apply_migrations.py` (CI `migrate` job) runs pending files from `database/migrations/` in filename order through the Supabase Management API. Each file runs with its tracking insert in one request into `public.repo_migrations(filename, checksum, applied_at)`; failure rolls that file back and stops the deploy. If the tracking table is empty the script refuses to run (seed a baseline first).
