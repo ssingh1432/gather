@@ -86,7 +86,7 @@ class PostCard extends StatelessWidget {
 
   String get _shareUrl => 'https://eiquoab.xyz/post?id=${post.id}';
 
-  String get _shareText => post.textContent.isNotEmpty ? post.textContent : 'Check out this post on Gather';
+  String get _shareText => post.textContent.isNotEmpty ? post.textContent : 'Check out this post on NollyJolly';
 
   Future<void> _launchShare(BuildContext context, Uri uri, {String target = 'external'}) async {
     final uid = SupabaseConfig.currentUserId;
@@ -190,7 +190,7 @@ class PostCard extends StatelessWidget {
                       Navigator.pop(sheetContext);
                       _launchShare(
                         context,
-                        Uri(scheme: 'mailto', queryParameters: {'subject': 'Check this out on Gather', 'body': '$_shareText\n\n$_shareUrl'}),
+                        Uri(scheme: 'mailto', queryParameters: {'subject': 'Check this out on NollyJolly', 'body': '$_shareText\n\n$_shareUrl'}),
                       );
                     },
                   ),
