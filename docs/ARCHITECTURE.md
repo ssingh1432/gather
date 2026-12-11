@@ -1,4 +1,4 @@
-# Gather — Architecture
+# NollyJolly — Architecture
 
 Flutter client talking directly to Supabase. No hand-written application server.
 
