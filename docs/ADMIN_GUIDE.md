@@ -1,4 +1,4 @@
-# Gather — Admin Guide
+# NollyJolly — Admin Guide
 
 Access: users with `role = 'admin'`. Moderators see a subset based on `moderator_permissions`.
 Admin dashboard sections (`admin_dashboard_screen.dart`): Overview, Users, Posts, Communities, Audit Log, Platform Analytics, Security, Storage, Realtime Status, System Health, Backup Status, Moderator Management, Role Management, Permissions, Announcements, Notifications, Settings. Legal and moderation queues have their own screens (Legal dashboard, Moderation).
