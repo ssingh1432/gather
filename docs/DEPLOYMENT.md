@@ -1,4 +1,4 @@
-# Gather — Deployment Guide
+# NollyJolly — Deployment Guide
 
 ## Pipeline (`.github/workflows/flutter-ci.yml`)
 1. `analyze-and-test` — `flutter analyze`, `flutter test` (all PRs and pushes)
