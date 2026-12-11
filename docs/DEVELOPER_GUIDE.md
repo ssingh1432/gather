@@ -1,4 +1,4 @@
-# Gather — Developer Guide
+# NollyJolly — Developer Guide
 
 ## Setup
 ```
