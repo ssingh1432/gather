@@ -336,7 +336,7 @@ class _S extends ConsumerState<HomeFeedScreen> {
           children: [
             Image.asset('assets/brand/gather_mark.png', width: 28, height: 28),
             const SizedBox(width: 8),
-            const Text('Gather'),
+            const Text('NollyJolly'),
           ],
         ),
         actions: const [NotificationBell(), TopBarProfileLink()],
