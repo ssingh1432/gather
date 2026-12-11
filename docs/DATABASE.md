@@ -1,4 +1,4 @@
-# Gather — Database & API Documentation
+# NollyJolly — Database & API Documentation
 
 Living reference for the Supabase/Postgres backend. Written as part of
 Phase 10 Step 21; keep it updated when the schema changes rather than
@@ -6,7 +6,7 @@ letting it drift — a stale doc is worse than no doc.
 
 ## 1. How this backend is structured
 
-Gather has no separate application server. The Flutter client talks
+NollyJolly has no separate application server. The Flutter client talks
 directly to Supabase:
 
 - **Postgres** — all persistent data, plus business logic that must be
