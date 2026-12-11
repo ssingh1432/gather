@@ -160,7 +160,7 @@ class _PageVisitorPostHomeCardState extends State<PageVisitorPostHomeCard> {
     }
     final link = _postLink();
     if (link == null) return;
-    final poster = widget.post.authorUsername?.isNotEmpty == true ? '@${widget.post.authorUsername}' : 'Gather user';
+    final poster = widget.post.authorUsername?.isNotEmpty == true ? '@${widget.post.authorUsername}' : 'NollyJolly user';
     final text = widget.post.textContent.trim();
     try {
       await Share.share(['Posted by $poster on ${widget.pageName.isEmpty ? 'Page' : widget.pageName}', if (text.isNotEmpty) text, link].join('\n\n'));
@@ -181,7 +181,7 @@ class _PageVisitorPostHomeCardState extends State<PageVisitorPostHomeCard> {
 
   @override
   Widget build(BuildContext context) {
-    final authorName = widget.post.authorUsername?.isNotEmpty == true ? '@${widget.post.authorUsername}' : 'Gather user';
+    final authorName = widget.post.authorUsername?.isNotEmpty == true ? '@${widget.post.authorUsername}' : 'NollyJolly user';
     final canViewPage = widget.pageId?.isNotEmpty == true;
     final media = widget.post.mediaItems.map((item) => <String, dynamic>{'type': item.mediaType, 'url': item.mediaUrl, 'name': item.mediaType.toUpperCase()}).toList();
 
