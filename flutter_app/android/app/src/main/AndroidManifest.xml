@@ -6,7 +6,7 @@
     <uses-permission android:name="android.permission.CAMERA"/>
     <uses-feature android:name="android.hardware.camera" android:required="false"/>
     <application
-        android:label="Gather"
+        android:label="NollyJolly"
         android:name="${applicationName}"
         android:icon="@mipmap/ic_launcher">
         <!-- AdMob App ID. This is Google's official public TEST app ID —
@@ -43,8 +43,8 @@
                 <category android:name="android.intent.category.LAUNCHER"/>
             </intent-filter>
             <!-- Lets people tap "Share" in Facebook/TikTok/any app and send
-                 a link or text straight into a new Gather post, without
-                 Gather ever needing to import/host that platform's content
+                 a link or text straight into a new NollyJolly post, without
+                 NollyJolly ever needing to import/host that platform's content
                  directly. -->
             <intent-filter>
                 <action android:name="android.intent.action.SEND"/>
