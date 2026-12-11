@@ -1,4 +1,4 @@
-# Gather — Testing Strategy (Phase 17)
+# NollyJolly — Testing Strategy (Phase 17)
 
 ## Pyramid
 | Layer | Tool | Location | Runs in CI |
