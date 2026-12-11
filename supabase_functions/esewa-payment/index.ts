@@ -29,7 +29,7 @@
 //        - update page_payment_transactions.status and the
 //          purpose-specific row (donation/subscriber/order),
 //        - serve a plain confirmation page telling the person to return
-//          to the Gather app.
+//          to the NollyJolly app.
 //   4. The Flutter client watches its own transaction row over Supabase
 //      Realtime (RLS already scopes SELECT to payer_id = auth.uid()) to
 //      reflect the final status without polling.
@@ -259,7 +259,7 @@ async function applySideEffect(t: Transaction, success: boolean) {
 async function handleReturn(req: Request, success: boolean): Promise<Response> {
   const url = new URL(req.url);
   const dataParam = url.searchParams.get("data");
-  if (!dataParam) return htmlPage("Payment incomplete", "No payment data was received. If you completed payment, please check the Gather app in a moment.");
+  if (!dataParam) return htmlPage("Payment incomplete", "No payment data was received. If you completed payment, please check the NollyJolly app in a moment.");
 
   let decoded: Record<string, unknown>;
   try {
@@ -302,8 +302,8 @@ async function handleReturn(req: Request, success: boolean): Promise<Response> {
   await applySideEffect(t, isComplete);
 
   return isComplete
-    ? htmlPage("Payment successful", "Thank you! Your payment went through. You can return to the Gather app now.")
-    : htmlPage("Payment not completed", "This payment wasn't completed. You can return to the Gather app and try again.");
+    ? htmlPage("Payment successful", "Thank you! Your payment went through. You can return to the NollyJolly app now.")
+    : htmlPage("Payment not completed", "This payment wasn't completed. You can return to the NollyJolly app and try again.");
 }
 
 // ---- Entry point ------------------------------------------------------------
@@ -326,6 +326,6 @@ Deno.serve(async (req: Request) => {
     return new Response("Not found", { status: 404 });
   } catch (err) {
     console.log("DEBUG: esewa-payment error", String(err));
-    return htmlPage("Something went wrong", "Please return to the Gather app and try again.");
+    return htmlPage("Something went wrong", "Please return to the NollyJolly app and try again.");
   }
 });
