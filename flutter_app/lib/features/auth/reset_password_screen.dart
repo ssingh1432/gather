@@ -99,7 +99,7 @@ class _ResetPasswordScreenState extends ConsumerState<ResetPasswordScreen> {
                     const SizedBox(height: 16),
                     FilledButton(
                       onPressed: () => context.go('/'),
-                      child: const Text('Continue to Gather'),
+                      child: const Text('Continue to NollyJolly'),
                     ),
                   ],
                 )
