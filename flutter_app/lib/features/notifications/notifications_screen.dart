@@ -174,7 +174,7 @@ class _NotificationsScreenState extends State<NotificationsScreen> {
       case 'report_update':
         return 'A report you filed has been reviewed';
       case 'admin_broadcast':
-        return (n['metadata'] as Map?)?['title']?.toString() ?? 'Announcement from Gather';
+        return (n['metadata'] as Map?)?['title']?.toString() ?? 'Announcement from NollyJolly';
       default:
         return '$actorName interacted with your post';
     }
