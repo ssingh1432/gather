@@ -10,7 +10,7 @@ import 'community_theme.dart';
 
 /// Creates a community-native event (Step 11). Supports a simple recurrence
 /// picker (none / weekly / every 2 weeks / monthly) rather than exposing raw
-/// RRULE syntax to the user — Gather targets everyday community organizers,
+/// RRULE syntax to the user — NollyJolly targets everyday community organizers,
 /// not calendar power users.
 class CreateCommunityEventScreen extends StatefulWidget {
   const CreateCommunityEventScreen({super.key, required this.communityId});
