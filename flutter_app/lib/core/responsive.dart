@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 
-/// Breakpoints tuned for Gather's content-heavy, feed-style screens.
+/// Breakpoints tuned for NollyJolly's content-heavy, feed-style screens.
 /// Values follow common Material/Web conventions rather than exact device
 /// widths, since Flutter Web runs in a resizable browser window.
 class Breakpoints {
