@@ -417,7 +417,7 @@ class _InviteSheetState extends State<_InviteSheet> {
                   IconButton(
                     icon: const Icon(Icons.share_outlined),
                     tooltip: 'Share',
-                    onPressed: () => Share.share('Join my community on Gather! Use invite code $_generatedCode in the app.'),
+                    onPressed: () => Share.share('Join my community on NollyJolly! Use invite code $_generatedCode in the app.'),
                   ),
                 ],
               ),
