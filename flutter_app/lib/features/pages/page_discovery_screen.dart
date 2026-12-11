@@ -58,7 +58,7 @@ class _PageDiscoveryScreenState extends State<PageDiscoveryScreen> {
       case _DiscoverySort.nearby:
         // No lat/lng UI yet (see migration 085's `page_nearby_geo` note),
         // and no reliable per-user location signal in this build, so
-        // "Nearby" currently uses Gather's Nepal-based directory.
+        // "Nearby" currently uses NollyJolly's Nepal-based directory.
         data = await _repo.nearbyPagesByText(country: 'Nepal');
       case _DiscoverySort.popular:
         data = await _repo.searchPages(query: query.isEmpty ? null : query, categoryId: _selectedCategoryId);
