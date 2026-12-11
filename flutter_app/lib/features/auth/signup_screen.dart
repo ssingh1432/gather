@@ -179,7 +179,7 @@ class _SignupScreenState extends ConsumerState<SignupScreen> {
               Image.asset('assets/brand/gather_mark.png', width: 64, height: 64),
               const SizedBox(height: 8),
               Text(
-                'Join Gather',
+                'Join NollyJolly',
                 textAlign: TextAlign.center,
                 style: Theme.of(context).textTheme.headlineSmall,
               ),
