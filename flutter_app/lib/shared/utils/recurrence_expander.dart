@@ -1,6 +1,6 @@
 /// Expands a small, deliberately-limited RRULE-style subset into concrete
 /// occurrence dates. This is intentionally NOT a full RFC 5545 parser —
-/// Gather only needs the common cases communities actually use (weekly
+/// NollyJolly only needs the common cases communities actually use (weekly
 /// meetups, monthly gatherings, daily standups). Anything more exotic can be
 /// modeled as a series of one-off events instead.
 ///
