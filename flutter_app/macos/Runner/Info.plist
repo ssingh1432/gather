@@ -28,7 +28,7 @@
 	<string>MainMenu</string>
 	<key>NSPrincipalClass</key>
 	<string>NSApplication</string>
-	<!-- Lets the OS hand control back to Gather after the person finishes
+	<!-- Lets the OS hand control back to NollyJolly after the person finishes
 	     Google sign-in in their browser (macOS has no native Google Sign-In
 	     SDK, so this uses a browser-redirect flow — see
 	     AuthService.signInWithGoogleOAuth and the AppLinks listener in
@@ -47,6 +47,6 @@
 		</dict>
 	</array>
 	<key>NSMicrophoneUsageDescription</key>
-	<string>Gather uses the microphone to record voice messages.</string>
+	<string>NollyJolly uses the microphone to record voice messages.</string>
 </dict>
 </plist>
