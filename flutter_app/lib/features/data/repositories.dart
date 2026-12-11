@@ -1880,7 +1880,7 @@ class ProfileRepository {
     return users.take(limit).toList();
   }
 
-  /// "Add Friend" on the recommendations row. Gather's social graph is a
+  /// "Add Friend" on the recommendations row. NollyJolly's social graph is a
   /// single-sided follow (no separate accept step), so sending a request
   /// simply follows the person — the button just reads "Requested" until
   /// the row refreshes.
