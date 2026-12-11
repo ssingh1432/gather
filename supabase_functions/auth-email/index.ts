@@ -21,9 +21,9 @@ const RESEND_API_KEY = Deno.env.get("RESEND_API_KEY") ?? "";
 const RAW_HOOK_SECRET = Deno.env.get("SEND_EMAIL_HOOK_SECRET") ?? "";
 const HOOK_SECRET = RAW_HOOK_SECRET.replace("v1,whsec_", "");
 const SUPABASE_URL = Deno.env.get("SUPABASE_URL") ?? "";
-const FROM_ADDRESS = Deno.env.get("AUTH_EMAIL_FROM") || "Gather <noreply@eiquoab.xyz>";
+const FROM_ADDRESS = Deno.env.get("AUTH_EMAIL_FROM") || "NollyJolly <noreply@eiquoab.xyz>";
 
-const BRAND_COLOR = "#0F766E"; // teal, matches the Gather mark
+const BRAND_COLOR = "#0F766E"; // teal, matches the NollyJolly mark
 
 interface HookPayload {
   user: { email: string; user_metadata?: Record<string, unknown> };
@@ -63,7 +63,7 @@ function emailShell(preheader: string, heading: string, bodyHtml: string): strin
       <tr><td align="center">
         <table width="480" cellpadding="0" cellspacing="0" style="background:#ffffff;border-radius:12px;overflow:hidden;">
           <tr><td style="background:${BRAND_COLOR};padding:24px 32px;">
-            <span style="color:#ffffff;font-size:20px;font-weight:700;letter-spacing:0.3px;">Gather</span>
+            <span style="color:#ffffff;font-size:20px;font-weight:700;letter-spacing:0.3px;">NollyJolly</span>
           </td></tr>
           <tr><td style="padding:32px;">
             <h1 style="margin:0 0 16px;font-size:20px;color:#111827;">${heading}</h1>
@@ -94,10 +94,10 @@ function renderEmail(payload: HookPayload): { subject: string; html: string } {
   switch (email_action_type) {
     case "signup":
       return {
-        subject: "Confirm your email for Gather",
+        subject: "Confirm your email for NollyJolly",
         html: emailShell(
-          "Confirm your email to finish creating your Gather account.",
-          "Welcome to Gather 👋",
+          "Confirm your email to finish creating your NollyJolly account.",
+          "Welcome to NollyJolly 👋",
           `<p style="color:#374151;font-size:15px;line-height:1.5;">Tap the button below to confirm your email and activate your account.</p>
            ${button(link, "Confirm email")}
            ${fallbackLink(link)}`,
@@ -105,11 +105,11 @@ function renderEmail(payload: HookPayload): { subject: string; html: string } {
       };
     case "recovery":
       return {
-        subject: "Reset your Gather password",
+        subject: "Reset your NollyJolly password",
         html: emailShell(
-          "Reset your Gather password.",
+          "Reset your NollyJolly password.",
           "Reset your password",
-          `<p style="color:#374151;font-size:15px;line-height:1.5;">We got a request to reset the password for your Gather account. This link expires in 1 hour.</p>
+          `<p style="color:#374151;font-size:15px;line-height:1.5;">We got a request to reset the password for your NollyJolly account. This link expires in 1 hour.</p>
            ${button(link, "Reset password")}
            ${fallbackLink(link)}
            <p style="color:#9CA3AF;font-size:13px;">Didn't request this? Your password is still safe — just ignore this email.</p>`,
@@ -117,21 +117,21 @@ function renderEmail(payload: HookPayload): { subject: string; html: string } {
       };
     case "email_change":
       return {
-        subject: "Confirm your new email for Gather",
+        subject: "Confirm your new email for NollyJolly",
         html: emailShell(
-          "Confirm your new email address for Gather.",
+          "Confirm your new email address for NollyJolly.",
           "Confirm your new email",
-          `<p style="color:#374151;font-size:15px;line-height:1.5;">Tap below to confirm this is your new email address for Gather.</p>
+          `<p style="color:#374151;font-size:15px;line-height:1.5;">Tap below to confirm this is your new email address for NollyJolly.</p>
            ${button(link, "Confirm new email")}
            ${fallbackLink(link)}`,
         ),
       };
     case "magiclink":
       return {
-        subject: "Your Gather sign-in link",
+        subject: "Your NollyJolly sign-in link",
         html: emailShell(
-          "Your Gather sign-in link.",
-          "Sign in to Gather",
+          "Your NollyJolly sign-in link.",
+          "Sign in to NollyJolly",
           `<p style="color:#374151;font-size:15px;line-height:1.5;">Tap below to sign in. This link expires shortly.</p>
            ${button(link, "Sign in")}
            ${fallbackLink(link)}`,
@@ -139,9 +139,9 @@ function renderEmail(payload: HookPayload): { subject: string; html: string } {
       };
     case "reauthentication":
       return {
-        subject: "Your Gather verification code",
+        subject: "Your NollyJolly verification code",
         html: emailShell(
-          "Your Gather verification code.",
+          "Your NollyJolly verification code.",
           "Verify it's you",
           `<p style="color:#374151;font-size:15px;line-height:1.5;">Enter this code to continue:</p>
            <p style="font-size:28px;font-weight:700;letter-spacing:4px;color:${BRAND_COLOR};">${payload.email_data.token}</p>`,
@@ -149,8 +149,8 @@ function renderEmail(payload: HookPayload): { subject: string; html: string } {
       };
     default:
       return {
-        subject: "Gather account notification",
-        html: emailShell("Gather account notification.", "Account update", `${button(link, "Continue")}${fallbackLink(link)}`),
+        subject: "NollyJolly account notification",
+        html: emailShell("NollyJolly account notification.", "Account update", `${button(link, "Continue")}${fallbackLink(link)}`),
       };
   }
 }
