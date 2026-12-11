@@ -1,11 +1,11 @@
 {
-    "name": "Gather",
-    "short_name": "Gather",
+    "name": "NollyJolly",
+    "short_name": "NollyJolly",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#1D9E75",
     "theme_color": "#1D9E75",
-    "description": "Gather \u2014 connect with your community.",
+    "description": "NollyJolly \u2014 connect with your community.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [
