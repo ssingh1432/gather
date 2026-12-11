@@ -99,7 +99,7 @@ class _PageVisitorPostCardState extends State<PageVisitorPostCard> {
         ? Map<String, dynamic>.from(widget.post['users'] as Map)
         : <String, dynamic>{};
     final authorName = author['display_name']?.toString().trim();
-    final poster = authorName?.isNotEmpty == true ? authorName! : 'Gather user';
+    final poster = authorName?.isNotEmpty == true ? authorName! : 'NollyJolly user';
     final url = 'https://eiquoab.xyz/page?id=$pageId&visitorPostId=$id';
     final body = ['Posted by $poster on $pageName', if (text?.isNotEmpty == true) text!, url].join('\n\n');
 
@@ -122,7 +122,7 @@ class _PageVisitorPostCardState extends State<PageVisitorPostCard> {
         ? name!
         : username?.isNotEmpty == true
             ? '@$username'
-            : 'Gather user';
+            : 'NollyJolly user';
     final media = widget.post['media'] is List
         ? List<Map<String, dynamic>>.from((widget.post['media'] as List).whereType<Map>())
         : const <Map<String, dynamic>>[];
