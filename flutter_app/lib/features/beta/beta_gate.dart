@@ -37,7 +37,7 @@ class _ClosedBetaBlocked extends StatelessWidget {
               Text('Closed beta access required', style: Theme.of(context).textTheme.titleLarge, textAlign: TextAlign.center),
               const SizedBox(height: 8),
               const Text(
-                'Gather is currently limited to invited beta testers. If you were invited, log in with the same email address from your invite.',
+                'NollyJolly is currently limited to invited beta testers. If you were invited, log in with the same email address from your invite.',
                 textAlign: TextAlign.center,
               ),
               const SizedBox(height: 16),
