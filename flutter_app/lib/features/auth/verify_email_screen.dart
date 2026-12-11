@@ -115,7 +115,7 @@ class _VerifyEmailScreenState extends ConsumerState<VerifyEmailScreen> {
         context.go('/verify-phone?phone=${widget.phone}');
       } else {
         ScaffoldMessenger.of(context).showSnackBar(
-          const SnackBar(content: Text('Welcome to Gather!')),
+          const SnackBar(content: Text('Welcome to NollyJolly!')),
         );
         await showProfileCompletionPrompt(context);
       }
