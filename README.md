@@ -1,4 +1,4 @@
-# Gather MVP
+# NollyJolly MVP
 
 ## Completed features
 - Auth flow (signup/login/forgot password/logout) with Supabase.
